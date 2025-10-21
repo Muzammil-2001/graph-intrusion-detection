@@ -61,6 +61,4 @@ This project builds a reproducible pipeline for graph-driven anomaly detection o
 - **Temporal Graphs**: Incorporate time-aware edges or dynamic graph snapshots to capture evolving attack patterns.
 - **Online Inference**: Wrap the trained GNN or XGBoost model in a real-time API for streaming detection scenarios.
 - **Hyperparameter Search**: Systematically tune GNN architectures (depth, attention heads, sampling strategies) to close any residual gap with tabular baselines.
-enchmark Expansion**: Evaluate on additional intrusion datasets (e.g., CICIDS2017) to demonstrate generalisation.
-
 ---
