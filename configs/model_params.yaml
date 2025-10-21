@@ -1,0 +1,33 @@
+# Model-specific hyperparameters for advanced intrusion detection models
+
+graphsage:
+  hidden_dim: 128
+  num_layers: 3
+  dropout: 0.3
+  lr: 0.005
+  weight_decay: 0.0005
+  epochs: 200
+  patience: 40
+
+gat:
+  hidden_dim: 16
+  num_layers: 2
+  heads: [8, 1]
+  dropout: 0.4
+  lr: 0.003
+  weight_decay: 0.0005
+  epochs: 200
+  patience: 50
+
+gae:
+  hidden_dim: 64
+  lr: 0.01
+  weight_decay: 0.0005
+  epochs: 200
+
+xgboost:
+  n_estimators: 300
+  learning_rate: 0.05
+  max_depth: 6
+  subsample: 0.8
+  colsample_bytree: 0.8

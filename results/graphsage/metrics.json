@@ -1,0 +1,5 @@
+{
+  "graphsage_auc": 0.9545454545454545,
+  "num_nodes": 82,
+  "graphsage_f1": 0.8
+}

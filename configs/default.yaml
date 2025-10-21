@@ -1,0 +1,42 @@
+# Default configuration for graph-based intrusion detection project
+
+# This YAML file contains default paths and settings
+# for data processing, model training, and evaluation.
+
+# Data paths and canonical filenames
+data:
+  raw_dir: data/raw               # directory containing raw CSVs
+  processed_dir: data/processed   # directory to store processed data
+
+files:
+  scaled_features: unsw_nb15_scaled_features.parquet
+  edge_features: unsw_nb15_edge_features.parquet
+  node_features: unsw_nb15_node_features.parquet
+  node_embeddings: unsw_nb15_node_embeddings.csv
+
+# Preprocessing settings
+preprocessing:
+  scale_method: robust            
+  test_size: 0.2                  
+  random_state: 42                
+
+# Model selection
+model:
+  type: graphsage
+  use_embeddings: true
+  hidden_dim: 128
+  num_layers: 3
+  dropout: 0.3
+
+# Training settings
+training:
+  epochs: 150
+  batch_size: 32                  
+  learning_rate: 0.005            
+  weight_decay: 0.0005            
+  patience: 40
+
+# Output paths
+output:
+  results_dir: results            # directory to save metrics and plots
+  models_dir: models              # directory to save trained model weights
